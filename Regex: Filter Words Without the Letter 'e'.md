@@ -14,7 +14,29 @@ To write a Python program that filters out and returns all elements from a list 
 5. Print the final filtered list.
 
 ## 🧾 Program
-Add code here
-## Output
+num = int(input("Enter a number: "))
 
+temp = num
+
+rev = 0
+
+
+while temp > 0:
+    rev = (10 * rev) + (temp % 10)
+
+    temp = temp // 10
+
+
+if rev == num:
+
+    print(f"{num} is a palindrome.")
+
+else:
+
+    print(f"{num} is not a palindrome.")
+## Output
+Enter a number: 121
+
+121 is a palindrome.
 ## Result
+Thus, the Python program to check whether a given number is a palindrome by reversing its digits using a while loop was written and executed successfully.
